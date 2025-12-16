@@ -1,0 +1,225 @@
+<!-- Navigation Section -->
+<nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+  <div class="container">
+    <a class="navbar-brand text-uppercase" href="#">Aurora Tours</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#packages">Packages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#faq">FAQ</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Modal Section -->
+<div class="modal fade" tabindex="-1" id="booking-modal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Checkout</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        
+        <form action="#">
+            <div class="row g-2"> 
+                <div class="col-sm-6">
+                    <div class="form-floating">
+               <input id="email1" type="email" class="form-control" placeholder="Your email"> 
+                <label for="email1">Email address</label> 
+            </div>
+            </div>
+
+            <div class="col-sm-6">
+                <div class="form-floating">
+                <select id ="select1" class="form-select">
+                    <option>Tokyo, Japan - $670</option>
+                    <option>England - $600</option>
+                    <option>Thailand- $500</option>
+                    <option>Paris, France - $750</option>
+                    <option>New York, USA - $800</option>
+                    <option>Bali, Indonesia - $650</option>
+                    <option>Sydney, Australia - $900</option>
+                </select>
+                <label for="select1">Pick a tour</label> 
+            </div>
+            </div> 
+        </div>
+        </form>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Checkout</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+ <!-- Carousel Section -->
+ <main> 
+    <div id="tourCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+             <div class="carousel-indicators">
+    <button type="button" data-bs-target="#tourCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#tourCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#tourCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+        <div class="carousel-item active c-item">
+            <img src="/Tour 1.jpg" class="d-block w-100 c-img" alt="Tour 1">
+            <div class="carousel-caption top-0 mt-4 ">
+              <p class="fs-3 mt-5 text-uppercase">Discover the hidden world</p>
+            <h1 class="display-1 fw-bolder text-capitalize">The Aurora Tours</h1>
+            <button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button>
+            </div>
+        </div>
+        <div class="carousel-item c-item">
+            <img src="/Tour 2.jpg" class="d-block w-100 c-img" alt="Tour 2">
+            <div class="carousel-caption top-0 mt-4">
+                <p class="fs-3 mt-5 text-uppercase">The season has arrived</p>
+            <h1 class="display-1 fw-bolder text-capitalize">3 available tours</h1>
+            <button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button> 
+            </div>
+        </div>
+        <div class="carousel-item c-item">
+            <img src="/Tour 3.jpg" class="d-block w-100 c-img" alt="Tour 3">
+            <div class="carousel-caption top-0 mt-4">
+                 <p class="fs-3 mt-5 text-uppercase">Destination activities</p>
+            <h1 class="display-1 fw-bolder text-capitalize">Boat Rides in Thailand</h1>
+            <button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button>
+            </div>
+        </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#tourCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#tourCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+ </main>
+
+ <!-- Overview Section -->
+  <section class="overview">
+    <div class="container h-100 d-flex align-items-center justify-content-around text-center py-5">
+        <div class="row w-100 fs-4">
+            <div class="col-xl">
+        <i class="bi bi-airplane-fill me-2"></i>
+        3 amazing destinations
+    </div>
+    <div class="col-xl">
+        <i class="bi bi-wallet-fill me-2"></i> 
+        Only pay 5% up front
+    </div>
+    <div class="col-xl">
+        <i class="bi bi-patch-check-fill me-2"></i>
+        1000's of customers 
+    </div>
+        </div>
+    </div>  
+  </section>
+
+  <!-- Cards Section -->
+<section id="packages" class="pt-5">
+    <h2 class="text-center my-5">Packages</h2>
+    <div class="container">
+        <div class="row">
+        <div class="col-lg">
+          <div class="card">
+            <img src="/Tour 1.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Tokyo, Japan - $670</h5>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt dolor hic debitis alias rem nam? Aperiam nihil perspiciatis quisquam atque necessitatibus mollitia minus vel, est, totam aliquid distinctio nulla harum!</p>
+                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button>
+            </div>
+          </div>  
+        </div>
+
+        <div class="col-lg">
+            <div class="card">
+            <img src="/Tour 2.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Stonehenge, England - $600</h5>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt dolor hic debitis alias rem nam? Aperiam nihil perspiciatis quisquam atque necessitatibus mollitia minus vel, est, totam aliquid distinctio nulla harum!</p>
+                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button>
+            </div>
+          </div> 
+        </div>
+        <div class="col-lg">
+            <div class="card">
+            <img src="/Tour 3.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Thailand - $500</h5>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt dolor hic debitis alias rem nam? Aperiam nihil perspiciatis quisquam atque necessitatibus mollitia minus vel, est, totam aliquid distinctio nulla harum!</p>
+                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button>
+            </div>
+          </div> 
+        </div>
+    </div>
+ </div>  
+</section>
+
+<!-- List Section -->
+ <section id="packages2" class="pt-5">
+    <h2 class="text-center my-5">Other Packages</h2>
+    <div class="container">
+        <div class="list-group w-75 mx-auto">
+  <a href="#" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#booking-modal">
+    Paris, France - $750
+  </a>
+  <a href="#" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#booking-modal">New York, USA - $800</a>
+  <a href="#" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#booking-modal">Bali, Indonesia - $650</a>
+  <a href="#" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#booking-modal">Sydney, Australia - $900</a>
+</div>
+    </div>
+ </section>
+
+<!-- FAQ/Accordion Section -->
+<section id="faq" class="my-5">
+        <h2 class="text-center mb-5">FAQ</h2>
+        <div class="container">
+             <div class="accordion w-75 mx-auto" id="faqAccordion">
+             <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        What is the cancellation policy?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+      <div class="accordion-body">
+        Our cancellation policy allows you to cancel your booking up to 48 hours before the scheduled departure for a full refund. Cancellations made within 48 hours will incur a 20% fee.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Are meals included in the tour packages?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+      <div class="accordion-body">
+        Yes, most of our tour packages include meals as specified in the itinerary. Please refer to the individual package details for more information on meal inclusions.
+      </div>
+    </div>
+  </div>
+        </div>
+        </div>
+</section>
+
+<!-- Footer Section -->
+ <footer class="bg-dark py-5 mt-5">
+    <div class="container text-light text-center">
+        <p class="display-5 mb-3">AuroraTours</p>
+        <small class="text-white-50">&copy; Copyright by OctoPlus. All rights reserved.</small>
+    </div>
+ </footer>
